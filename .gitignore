@@ -1,0 +1,25 @@
+# ambiente virtual
+.venv/
+venv/
+env/
+
+# cache Python
+__pycache__/
+*.py[cod]
+
+# arquivos gerados automaticamente (criados na primeira execução do app)
+data/dataset_completo.csv
+data/ibge_soja_raw.csv
+data/nasa_clima_raw.csv
+models/*.pkl
+models/metadata.json
+
+# variáveis de ambiente
+.env
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
