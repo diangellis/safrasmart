@@ -13,7 +13,7 @@ A ideia surgiu do interesse em entender como variáveis como clima, histórico d
 
 Os dados de produtividade utilizados vêm da **[CONAB — Séries Históricas de Grãos](https://www.conab.gov.br/info-agro/safras/serie-historica-das-safras)**, cobrindo 7 estados produtores (MT, PR, RS, GO, MS, BA, TO) de 2000 a 2023. Os dados climáticos são das **Normais Climatológicas do INMET (1991–2020)**.
 
-Também é possível enriquecer o dataset com dados reais via **NASA POWER API** e **IBGE SIDRA** (ambas gratuitas), rodando o script `data/coletar_dados.py`.
+Também é possível enriquecer o dataset com dados reais via **NASA POWER API** e **IBGE SIDRA**, rodando o script `data/coletar_dados.py`.
 
 ## Tecnologias Utilizadas
 
